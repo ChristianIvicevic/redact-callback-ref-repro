@@ -1,0 +1,18 @@
+{
+  "name": "redact-callback-ref-repro",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.24.0",
+  "scripts": {
+    "dev": "esbuild main.jsx --bundle --jsx=automatic --alias:react=@tanstack/redact --alias:react-dom/client=@tanstack/redact/dom-client --outfile=public/app.js --servedir=public --serve=127.0.0.1:4318",
+    "dev:react": "esbuild main.jsx --bundle --jsx=automatic --outfile=public/app.js --servedir=public --serve=127.0.0.1:4317"
+  },
+  "dependencies": {
+    "@tanstack/redact": "0.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
